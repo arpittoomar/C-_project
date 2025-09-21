@@ -1,0 +1,15 @@
+Project: Bus Reservation System (C++)
+
+Developed a console-based bus reservation system in C++ using Object-Oriented Programming (OOP) principles.
+
+Key Features:
+
+Book a seat
+
+Cancel a booking
+
+Display all booked/available seats
+
+Implemented using classes, arrays, and basic control flow to simulate a real-world reservation system.
+
+Demonstrated strong skills in C++ OOP, data management, and problem-solving.
